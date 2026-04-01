@@ -1,0 +1,32 @@
+{
+    "$schema": "https://go.kicad.org/pcm/schemas/v2",
+    "name": "HardEngine",
+    "description": "Ingeniously simple hardware",
+    "description_full": "I came up with this when day dreaming.",
+    "identifier": "com.github.Benedict-Bsl.HardEngine",
+    "type": "plugin",
+    "author": {
+        "name": "Uriel Manup",
+        "contact": {
+            "email":"urielmanup@gmail.com"
+        }
+    },
+    "maintainer": {
+        "name": "Uriel Manup",
+        "contact": {
+            "email":"urielmanup@gmail.com"
+        }
+    },
+    "license": "MIT",
+    "resources": {
+          "icon": "plugins/resources/icon.png"
+    },
+    "versions": [
+        {
+            "version": "1.0.0",
+            "status": "stable",
+            "kicad_version": "5.99"
+        }
+    ],
+    "tags": ["ai", "schematic", "automation", "grok"]
+}
