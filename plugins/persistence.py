@@ -3,7 +3,7 @@ from pathlib import Path
 
 class Persistence:
     def __init__(self):
-        self.history_dir = Path(os.path.expanduser("~/.kicad/ai_schematic_agent/history"))
+        self.history_dir = Path(os.path.expanduser("~/.kicad/HardEngine/history"))
         self.history_dir.mkdir(parents=True, exist_ok=True)
         self.db_path = self.history_dir / "index.db"
         self._init_db()

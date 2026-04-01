@@ -6,9 +6,9 @@ from .grok_client import GrokClient
 from .persistence import Persistence
 from .generator import SchematicGenerator
 
-class AISchematicAgent(wx.Frame):
+class HardEngine(wx.Frame):
     def __init__(self):
-        super().__init__(None, title="AI Schematic Agent (Grok)", size=(900, 700))
+        super().__init__(None, title="HardEngine AI (Grok)", size=(900, 700))
         self.persistence = Persistence()
         self.grok = GrokClient()
         self.generator = None
@@ -114,8 +114,8 @@ class AISchematicAgent(wx.Frame):
         wx.MessageBox("Offline replay coming in v1.1 – for now use Generate again", "Info")
 
     def on_show_history(self, event):
-        wx.MessageBox("History is saved in ~/.kicad/ai_schematic_agent/history\nOpen any .json file to inspect Grok responses", "History Location")
+        wx.MessageBox("History is saved in ~/.kicad/HardEngine/history\nOpen any .json file to inspect Grok responses", "History Location")
 
 # Register as KiCad action plugin
 def register():
-    return AISchematicAgent
+    return HardEngine
